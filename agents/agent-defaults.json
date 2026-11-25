@@ -7,18 +7,18 @@
   "files": [
     {
       "filename": "MeshService.exe",
-      "size": 14884864,
-      "sha384": "616d32a2fae4b4dd38df8a89b9a8eddb3be9fcbe4b6625072dad97fd8babae98a65c50e2ecf135c36ad3eb452440d95d"
+      "size": 14930944,
+      "sha384": "e3535aac79f0ffa4d88c3d51dd102f326655cfac8e61448b92dc2923760092260c6f5fed820920ab36427e687cceb222"
     },
     {
       "filename": "MeshService64.exe",
-      "size": 15715328,
-      "sha384": "b34e3c16baac065cbbbcc235bc8a630d60c2d236011cb12de5573fd26aad8f2337763aab9b0b6007d388414b28092839"
+      "size": 15761408,
+      "sha384": "19bbecb1b6360831f8527eb8d492df405a7d05b8fd639a2ef596538fcefed82b7548e8be2aba3567c80f6ef6fd49952d"
     },
     {
       "filename": "MeshServiceARM64.exe",
-      "size": 17575424,
-      "sha384": "6a158c4a3a8504a4fef246d10afb6f86bea1aa8ac990f02467fb7cf063877d44e250c24ee4dc00091fd7cd75de50be62"
+      "size": 17621504,
+      "sha384": "a4b56aad9bff056256dbe2a35804e7c89e07f25fd0fe773a33a8f797ee94112123f97c70c5121ae9581d289a64fd9bae"
     }
   ]
 }
