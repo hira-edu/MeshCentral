@@ -29,10 +29,6 @@ module.exports.CreateMeshDeviceFile = function (parent, ws, res, req, domain, us
         if (rcookie != null) { if (rcookie.ruserid != null) { obj.ruserid = rcookie.ruserid; } }
     }
 
-    // Relay session count (we may remove this in the future)
-    obj.relaySessionCounted = true;
-    parent.relaySessionCount++;
-
     // Mesh Rights
     const MESHRIGHT_EDITMESH = 1;
     const MESHRIGHT_MANAGEUSERS = 2;
@@ -72,6 +68,10 @@ module.exports.CreateMeshDeviceFile = function (parent, ws, res, req, domain, us
 
     // If there is no authentication, drop this connection
     if ((obj.id == null) || ((obj.user == null) && (obj.ruserid == null))) { try { obj.close(); parent.parent.debug('relay', 'FileRelay: Connection with no authentication (' + obj.req.clientIp + ')'); } catch (e) { console.log(e); } return; }
+
+    // Relay session count (we may remove this in the future)
+    obj.relaySessionCounted = true;
+    parent.relaySessionCount++;
 
     obj.sendAgentMessage = function (command, user, domainid) {
         var rights, mesh;
@@ -306,7 +306,12 @@ module.exports.CreateMeshDeviceFile = function (parent, ws, res, req, domain, us
         }
     }
 
+    // When the download ends or the browser goes away, close the agent side too. A paused agent socket otherwise waits
+    // forever for a res.write() callback that Node.js does not call once the browser's socket is destroyed.
+    if (res != null) { res.on('close', closeBothSides); }
+
     // If this is not an authenticated session, or the session does not have routing instructions, just go ahead an connect to existing session.
     performRelay();
+    if ((res != null) && (res.destroyed === true)) { closeBothSides(); } // The browser left before this handler ran
     return obj;
 };
