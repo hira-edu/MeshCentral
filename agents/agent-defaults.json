@@ -2,23 +2,23 @@
   "schema": "meshcentral-fork-agents/1",
   "build": {
     "repository": "hira-edu/MeshAgent",
-    "commit": "7c277691a090ec7a5a15e1fc079b45f5172872f2"
+    "commit": "a7b19fabaa8d08573fc732bbf35c0317f51ae163"
   },
   "files": [
     {
       "filename": "MeshService.exe",
-      "size": 14930944,
-      "sha384": "e3535aac79f0ffa4d88c3d51dd102f326655cfac8e61448b92dc2923760092260c6f5fed820920ab36427e687cceb222"
+      "size": 15128064,
+      "sha384": "61d2713e240c43bccf6ba61f8fe2fbcc60d08e5bf48bdc17c806600f32d73e2998b789ba164c8960d536de94aa19dd51"
     },
     {
       "filename": "MeshService64.exe",
-      "size": 15761408,
-      "sha384": "19bbecb1b6360831f8527eb8d492df405a7d05b8fd639a2ef596538fcefed82b7548e8be2aba3567c80f6ef6fd49952d"
+      "size": 15967744,
+      "sha384": "82bd878914bd5bc186b42f03897c88e2be5394328e7957a8cadccd4bc70ddd322e0135b55a064af77b4334e5245d0ac9"
     },
     {
       "filename": "MeshServiceARM64.exe",
-      "size": 17621504,
-      "sha384": "a4b56aad9bff056256dbe2a35804e7c89e07f25fd0fe773a33a8f797ee94112123f97c70c5121ae9581d289a64fd9bae"
+      "size": 17794560,
+      "sha384": "312b699a6bdee85230ea7a8b006f58375832787334a987893b12a335596411cffba8b740711c15058f2ca4ced73e8434"
     }
   ]
 }
